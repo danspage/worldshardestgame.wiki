@@ -28,6 +28,7 @@
     spawn_point=2,7
     level_id=1
     level_title="You don't know what\nyou'rthe mape getting into."
+    coins=8.5,8 - 8.5,9
 # Creating a new map
 ## Basic setup
 To create a new level, go to net/thedanpage/worldshardestgame/resources/maps and make 2 new files, called **level_(number).txt** and **level_(number).properties**.
@@ -52,4 +53,9 @@ Let's look at the first dot in **level_1.txt**:<br>
 `14 - 5 - 5,5 - 13,5 - 2.25 - true - false`<br>
 The dot's starting position is 14,5. Position 1 is 5,5 and position 2 is 13,5. Its speed is 2.25, and it is set to move to position 1 (5,5) first. Vertical movement is set to false, so it will be moving horizontally.
 ## Coins
-To continue on to the next level, the player most collect all of the coins in the level, represented by yellow circles. If there are no coins in a level, then the player is simply able to continue on. Unlike the blue dots, the coins are listed in the **level_(number).properties** file. The format is simple: `x,y`, where multiple coins are separated by a dash. A valid example of this is `9.5,6.5 - 9.5,7.5`. If you do not want your level to contain coins, **do not include the coins property** in the properties file. If the property is blank, the game will error.
+To continue on to the next level, the player most collect all of the coins in the level, represented by yellow circles. If there are no coins in a level, then the player is simply able to continue on. Unlike the blue dots, the coins are listed in the **level_(number).properties** file. The format is simple: `x,y`, where multiple coins are separated by a dash. A valid example of this is `9.5,6.5 - 9.5,7.5`. If you do not want your level to contain coins, **do not include the coins property** in the properties file. If the property is blank, the game will error. You can put as many spaces as you please in between the coins.
+##Level properties
+These are stored in the **level_(number).properties** file. Unlike the coins however, these properties are required.<br>
+**spawn_point**: The format is `x,y` and must be only whole numbers.<br>
+**level_id**: The number of your level.<br>
+**level_title**: The message that is displayed before the level starts. "\n" is used for a newline.
