@@ -39,4 +39,12 @@ Lines 1-15 of the text file determine the tiles of the map. It is important to k
 **3. Goal**<br>
 If you take another look back at the example map, you'll notice that 0 is the background and 1 is the floor tile. 2 is the spawn area, where the player starts, and 3 is the end, where if you collect of the coins and go to it, you will be brought to the next level. If no files for the next level are found, an empty map will be loaded.
 ## Blue dots
-These are those annoying blue dots that you have to avoid in the game. Again, refer back to the example map. Lines 20 and after are used for creating these annoying blue dots.
+These are those annoying blue dots that you have to avoid in the game. Again, refer back to the example map. Lines 20 and after are used for creating these annoying blue dots, and lines 16-19 are unused, so you can do whatever you want with them. The format for creating dots is:
+`x-y-x1,y1-x2,y2-speed-moveto_pos1_first-move_vertically`<br>
+x: The x coordinate of the dot's starting position.<br>
+y: The y coordinate of the dot's starting position.<br>
+x1,y1: The first point that the dot will move to and from.<br>
+x2,y2: The second point that the dot will move to and from.<br>
+speed: The speed of the dot. 1 is the default speed (1 pixel per game tick).<br>
+moveto_pos1_first: Whether the dot will start moving to x1,y1 first. This is either true or false, and if it is false, the dot will start moving to x2,y2 first.<br>
+move_vertically: Right now, only vertical or horizontal movement is supported. This is either true or false. If it is true, it will move straight up and down, and if it is false it will move straight left and right.<br>
