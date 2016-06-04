@@ -1,0 +1,42 @@
+# Example map
+## level_1.txt
+    00000000000000000000
+    00000000000000000000
+    00000000000000000000
+    00000000000000000000
+    00000000000000113330
+    02220111111111103330
+    02220111111111103330
+    02220111111111103330
+    02220111111111103330
+    02221100000000000000
+    00000000000000000000
+    00000000000000000000
+    00000000000000000000
+    00000000000000000000
+    00000000000000000000
+    
+    Format: x-y-x1,y1-x2,y2-speed-move_left_first-move_vertically
+    IMPORTANT: x2 >= x1 and y2 >= y1
+    
+    14 - 5 - 5,5 - 13,5 - 2.25 - true - false
+    14 - 7 - 5,7 - 13,7 - 2.25 - true - false
+    5 - 6 - 5,6 - 13,6 - 2.25 - false - false
+    5 - 8 - 5,8 - 13,8 - 2.25 - false - false
+## level_1.properties
+    #Level 1 properties
+    spawn_point=2,7
+    level_id=1
+    level_title="You don't know what\nyou'rthe mape getting into."
+# Creating a new map
+## Basic setup
+To create a new level, go to net/thedanpage/worldshardestgame/resources/maps and make 2 new files, called **level_(number).txt** and **level_(number).properties**.
+## Tiles
+Lines 1-15 of the text file determine the tiles of the map. It is important to know that the map is 16 tall and 20 tiles wide. On each line, you must use 16 numbers, 0-4 to draw the row of tiles.<br>
+**0. Background<br>**
+**1. Floor tile<br>**
+**2. Checkpoint** NOTE: These are not implemented yet, but will still be drawn to the screen. It is ideal to use these as a spawn area for visual purposes.<br>
+**3. Goal**<br>
+If you take another look back at the example map, you'll notice that 0 is the background and 1 is the floor tile. 2 is the spawn area, where the player starts, and 3 is the end, where if you collect of the coins and go to it, you will be brought to the next level. If no files for the next level are found, an empty map will be loaded.
+## Blue dots
+These are those annoying blue dots that you have to avoid in the game. Again, refer back to the example map. Lines 20 and after are used for creating these annoying blue dots.
