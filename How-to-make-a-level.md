@@ -56,6 +56,6 @@ The dot's starting position is 14,5. Position 1 is 5,5 and position 2 is 13,5. I
 To continue on to the next level, the player most collect all of the coins in the level, represented by yellow circles. If there are no coins in a level, then the player is simply able to continue on. Unlike the blue dots, the coins are listed in the **level_(number).properties** file. The format is simple: `x,y`, where multiple coins are separated by a dash. A valid example of this is `9.5,6.5 - 9.5,7.5`. If you do not want your level to contain coins, **do not include the coins property** in the properties file. If the property is blank, the game will error. You can put as many spaces as you please in between the coins.
 ##Level properties
 These are stored in the **level_(number).properties** file. Unlike the coins however, these properties are required.<br>
-**spawn_point**: The format is `x,y` and must be only whole numbers.<br>
+**spawn_point**: The format is `x,y` and must be only whole numbers. This is where the player spawns when the level starts.<br>
 **level_id**: The number of your level.<br>
 **level_title**: The message that is displayed before the level starts. "\n" is used for a newline.
